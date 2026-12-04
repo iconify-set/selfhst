@@ -1336,6 +1336,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:audible-light */
     case AudibleLight = 'selfhst:audible-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:audicle */
+    case Audicle = 'selfhst:audicle';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:audicle-dark */
+    case AudicleDark = 'selfhst:audicle-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:audicle-light */
+    case AudicleLight = 'selfhst:audicle-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:audiobookrequest */
     case Audiobookrequest = 'selfhst:audiobookrequest';
 
@@ -2223,6 +2232,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bytechef */
     case Bytechef = 'selfhst:bytechef';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bytesized-hosting */
+    case BytesizedHosting = 'selfhst:bytesized-hosting';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bytesized-hosting-dark */
+    case BytesizedHostingDark = 'selfhst:bytesized-hosting-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bytesized-hosting-light */
+    case BytesizedHostingLight = 'selfhst:bytesized-hosting-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bytestash */
     case Bytestash = 'selfhst:bytestash';
@@ -7891,6 +7909,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:hortusfox-light */
     case HortusfoxLight = 'selfhst:hortusfox-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:hostinger */
+    case Hostinger = 'selfhst:hostinger';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:hostinger-dark */
+    case HostingerDark = 'selfhst:hostinger-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:hostinger-light */
+    case HostingerLight = 'selfhst:hostinger-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:hpe-aruba */
     case HpeAruba = 'selfhst:hpe-aruba';
 
@@ -9580,6 +9607,9 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:leafwiki-light */
     case LeafwikiLight = 'selfhst:leafwiki-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:league-voice-recorder-backend */
+    case LeagueVoiceRecorderBackend = 'selfhst:league-voice-recorder-backend';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:leantime */
     case Leantime = 'selfhst:leantime';
 
@@ -10380,6 +10410,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mail-in-a-box */
     case MailInABox = 'selfhst:mail-in-a-box';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mailcheap */
+    case Mailcheap = 'selfhst:mailcheap';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mailcheap-dark */
+    case MailcheapDark = 'selfhst:mailcheap-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mailcheap-light */
+    case MailcheapLight = 'selfhst:mailcheap-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mailchimp */
     case Mailchimp = 'selfhst:mailchimp';
@@ -11913,6 +11952,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:msgvault-light */
     case MsgvaultLight = 'selfhst:msgvault-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mstream */
+    case Mstream = 'selfhst:mstream';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mstream-dark */
+    case MstreamDark = 'selfhst:mstream-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mstream-light */
+    case MstreamLight = 'selfhst:mstream-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mullvad-vpn */
     case MullvadVpn = 'selfhst:mullvad-vpn';
@@ -14155,6 +14203,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:osticket-light */
     case OsticketLight = 'selfhst:osticket-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:osv-scanner */
+    case OsvScanner = 'selfhst:osv-scanner';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:osv-scanner-dark */
+    case OsvScannerDark = 'selfhst:osv-scanner-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:osv-scanner-light */
+    case OsvScannerLight = 'selfhst:osv-scanner-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:ots */
     case Ots = 'selfhst:ots';
 
@@ -16276,6 +16333,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:qnap-light */
     case QnapLight = 'selfhst:qnap-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:quackback */
+    case Quackback = 'selfhst:quackback';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:quackback-dark */
+    case QuackbackDark = 'selfhst:quackback-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:quackback-light */
+    case QuackbackLight = 'selfhst:quackback-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:questdb */
     case Questdb = 'selfhst:questdb';
 
@@ -17290,10 +17356,16 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:romarr */
     case Romarr = 'selfhst:romarr';
 
-    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:romarr-dark */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/selfhst?icon=selfhst:romarr-dark
+     */
     case RomarrDark = 'selfhst:romarr-dark';
 
-    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:romarr-light */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/selfhst?icon=selfhst:romarr-light
+     */
     case RomarrLight = 'selfhst:romarr-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:romm */
@@ -17514,6 +17586,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:rybbit-light */
     case RybbitLight = 'selfhst:rybbit-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sable-matrix */
+    case SableMatrix = 'selfhst:sable-matrix';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sable-matrix-dark */
+    case SableMatrixDark = 'selfhst:sable-matrix-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sable-matrix-light */
+    case SableMatrixLight = 'selfhst:sable-matrix-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sablier */
     case Sablier = 'selfhst:sablier';
@@ -18222,6 +18303,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sipeed-light */
     case SipeedLight = 'selfhst:sipeed-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sitewatcher */
+    case Sitewatcher = 'selfhst:sitewatcher';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sitewatcher-dark */
+    case SitewatcherDark = 'selfhst:sitewatcher-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sitewatcher-light */
+    case SitewatcherLight = 'selfhst:sitewatcher-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:siyuan */
     case Siyuan = 'selfhst:siyuan';
@@ -20715,6 +20805,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:unregistry-light */
     case UnregistryLight = 'selfhst:unregistry-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:upbrr */
+    case Upbrr = 'selfhst:upbrr';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:upbrr-dark */
+    case UpbrrDark = 'selfhst:upbrr-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:upbrr-light */
+    case UpbrrLight = 'selfhst:upbrr-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:upload-assistant */
     case UploadAssistant = 'selfhst:upload-assistant';
