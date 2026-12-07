@@ -1273,6 +1273,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:atlas-network-light */
     case AtlasNetworkLight = 'selfhst:atlas-network-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:atlas-ourplace */
+    case AtlasOurplace = 'selfhst:atlas-ourplace';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:atlas-ourplace-dark */
+    case AtlasOurplaceDark = 'selfhst:atlas-ourplace-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:atlas-ourplace-light */
+    case AtlasOurplaceLight = 'selfhst:atlas-ourplace-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:atlasnode */
     case Atlasnode = 'selfhst:atlasnode';
 
