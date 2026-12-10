@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `selfhst` |
-| Icons | 7,524 |
+| Icons | 7,555 |
 | Deprecated icons | 12 (hidden by Iconify, still rendered) |
 | Author | [selfh.st](https://github.com/selfhst/icons) |
 | License | [CC BY 4.0](https://github.com/selfhst/icons/blob/main/LICENSE) (`CC-BY-4.0`) |

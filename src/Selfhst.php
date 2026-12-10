@@ -1876,6 +1876,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bitcoin-light */
     case BitcoinLight = 'selfhst:bitcoin-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bitgauge */
+    case Bitgauge = 'selfhst:bitgauge';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bitgauge-dark */
+    case BitgaugeDark = 'selfhst:bitgauge-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bitgauge-light */
+    case BitgaugeLight = 'selfhst:bitgauge-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bitify */
     case Bitify = 'selfhst:bitify';
 
@@ -2793,6 +2802,9 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:clean-slate-light */
     case CleanSlateLight = 'selfhst:clean-slate-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:clearml */
+    case Clearml = 'selfhst:clearml';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:clickhouse */
     case Clickhouse = 'selfhst:clickhouse';
@@ -4174,6 +4186,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:dockge-light */
     case DockgeLight = 'selfhst:dockge-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:dockhand */
+    case Dockhand = 'selfhst:dockhand';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:dockhand-dark */
+    case DockhandDark = 'selfhst:dockhand-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:dockhand-light */
+    case DockhandLight = 'selfhst:dockhand-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:docking-station */
     case DockingStation = 'selfhst:docking-station';
 
@@ -5220,6 +5241,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:faridoon-light */
     case FaridoonLight = 'selfhst:faridoon-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:farna-control */
+    case FarnaControl = 'selfhst:farna-control';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:farna-control-dark */
+    case FarnaControlDark = 'selfhst:farna-control-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:farna-control-light */
+    case FarnaControlLight = 'selfhst:farna-control-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:fasten-health */
     case FastenHealth = 'selfhst:fasten-health';
@@ -9067,6 +9097,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:kinto */
     case Kinto = 'selfhst:kinto';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:kiosk-satellite */
+    case KioskSatellite = 'selfhst:kiosk-satellite';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:kiosk-satellite-dark */
+    case KioskSatelliteDark = 'selfhst:kiosk-satellite-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:kiosk-satellite-light */
+    case KioskSatelliteLight = 'selfhst:kiosk-satellite-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:kiroshi */
     case Kiroshi = 'selfhst:kiroshi';
 
@@ -9129,6 +9168,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:klipper-light */
     case KlipperLight = 'selfhst:klipper-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:klique */
+    case Klique = 'selfhst:klique';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:klique-dark */
+    case KliqueDark = 'selfhst:klique-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:klique-light */
+    case KliqueLight = 'selfhst:klique-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:ko-fi */
     case KoFi = 'selfhst:ko-fi';
@@ -10407,6 +10455,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:magicmirror2-light */
     case Magicmirror2Light = 'selfhst:magicmirror2-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:maglane */
+    case Maglane = 'selfhst:maglane';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:maglane-dark */
+    case MaglaneDark = 'selfhst:maglane-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:maglane-light */
+    case MaglaneLight = 'selfhst:maglane-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mail-archiver */
     case MailArchiver = 'selfhst:mail-archiver';
@@ -11796,6 +11853,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:modrinth-light */
     case ModrinthLight = 'selfhst:modrinth-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:molcajete */
+    case Molcajete = 'selfhst:molcajete';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:molcajete-dark */
+    case MolcajeteDark = 'selfhst:molcajete-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:molcajete-light */
+    case MolcajeteLight = 'selfhst:molcajete-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:monero */
     case Monero = 'selfhst:monero';
@@ -13401,6 +13467,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:odysee-light */
     case OdyseeLight = 'selfhst:odysee-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:oh-my-cpa */
+    case OhMyCpa = 'selfhst:oh-my-cpa';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:oh-my-cpa-dark */
+    case OhMyCpaDark = 'selfhst:oh-my-cpa-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:oh-my-cpa-light */
+    case OhMyCpaLight = 'selfhst:oh-my-cpa-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:oikos */
     case Oikos = 'selfhst:oikos';
@@ -20344,6 +20419,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:trilium-notes-light */
     case TriliumNotesLight = 'selfhst:trilium-notes-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:trivy */
+    case Trivy = 'selfhst:trivy';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:trivy-dark */
+    case TrivyDark = 'selfhst:trivy-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:trivy-light */
+    case TrivyLight = 'selfhst:trivy-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:trmnl */
     case Trmnl = 'selfhst:trmnl';
 
@@ -22251,6 +22335,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:yarr-light */
     case YarrLight = 'selfhst:yarr-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:yata */
+    case Yata = 'selfhst:yata';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:yata-dark */
+    case YataDark = 'selfhst:yata-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:yata-light */
+    case YataLight = 'selfhst:yata-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:yeetfile */
     case Yeetfile = 'selfhst:yeetfile';
