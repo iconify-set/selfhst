@@ -8689,6 +8689,96 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfa-go-light */
     case JfaGoLight = 'selfhst:jfa-go-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-advanced-security */
+    case JfrogAdvancedSecurity = 'selfhst:jfrog-advanced-security';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-advanced-security-dark */
+    case JfrogAdvancedSecurityDark = 'selfhst:jfrog-advanced-security-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-advanced-security-light */
+    case JfrogAdvancedSecurityLight = 'selfhst:jfrog-advanced-security-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-ai-security */
+    case JfrogAiSecurity = 'selfhst:jfrog-ai-security';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-ai-security-dark */
+    case JfrogAiSecurityDark = 'selfhst:jfrog-ai-security-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-ai-security-light */
+    case JfrogAiSecurityLight = 'selfhst:jfrog-ai-security-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-apptrust */
+    case JfrogApptrust = 'selfhst:jfrog-apptrust';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-apptrust-dark */
+    case JfrogApptrustDark = 'selfhst:jfrog-apptrust-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-apptrust-light */
+    case JfrogApptrustLight = 'selfhst:jfrog-apptrust-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-artifactory */
+    case JfrogArtifactory = 'selfhst:jfrog-artifactory';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-artifactory-dark */
+    case JfrogArtifactoryDark = 'selfhst:jfrog-artifactory-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-artifactory-light */
+    case JfrogArtifactoryLight = 'selfhst:jfrog-artifactory-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-connect */
+    case JfrogConnect = 'selfhst:jfrog-connect';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-connect-dark */
+    case JfrogConnectDark = 'selfhst:jfrog-connect-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-connect-light */
+    case JfrogConnectLight = 'selfhst:jfrog-connect-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-curation */
+    case JfrogCuration = 'selfhst:jfrog-curation';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-curation-dark */
+    case JfrogCurationDark = 'selfhst:jfrog-curation-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-curation-light */
+    case JfrogCurationLight = 'selfhst:jfrog-curation-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-distribution */
+    case JfrogDistribution = 'selfhst:jfrog-distribution';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-distribution-dark */
+    case JfrogDistributionDark = 'selfhst:jfrog-distribution-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-distribution-light */
+    case JfrogDistributionLight = 'selfhst:jfrog-distribution-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-ml */
+    case JfrogMl = 'selfhst:jfrog-ml';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-ml-dark */
+    case JfrogMlDark = 'selfhst:jfrog-ml-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-ml-light */
+    case JfrogMlLight = 'selfhst:jfrog-ml-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-runtime */
+    case JfrogRuntime = 'selfhst:jfrog-runtime';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-runtime-dark */
+    case JfrogRuntimeDark = 'selfhst:jfrog-runtime-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-runtime-light */
+    case JfrogRuntimeLight = 'selfhst:jfrog-runtime-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-xray */
+    case JfrogXray = 'selfhst:jfrog-xray';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-xray-dark */
+    case JfrogXrayDark = 'selfhst:jfrog-xray-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jfrog-xray-light */
+    case JfrogXrayLight = 'selfhst:jfrog-xray-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jinear */
     case Jinear = 'selfhst:jinear';
 
@@ -17571,6 +17661,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:rudder-light */
     case RudderLight = 'selfhst:rudder-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:run-ai */
+    case RunAi = 'selfhst:run-ai';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:run-ai-dark */
+    case RunAiDark = 'selfhst:run-ai-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:run-ai-light */
+    case RunAiLight = 'selfhst:run-ai-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:rundeck */
     case Rundeck = 'selfhst:rundeck';
