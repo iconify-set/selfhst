@@ -15,6 +15,8 @@ composer require iconify-set/selfhst
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\Selfhst` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -47,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `selfhst` |
-| Icons | 7,632 |
+| Icons | 7,692 |
 | Deprecated icons | 12 (hidden by Iconify, still rendered) |
 | Author | [selfh.st](https://github.com/selfhst/icons) |
 | License | [CC BY 4.0](https://github.com/selfhst/icons/blob/main/LICENSE) (`CC-BY-4.0`) |
