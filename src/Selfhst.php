@@ -4147,6 +4147,9 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:dji-logbook-light */
     case DjiLogbookLight = 'selfhst:dji-logbook-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:dnsmasq */
+    case Dnsmasq = 'selfhst:dnsmasq';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:docassemble */
     case Docassemble = 'selfhst:docassemble';
 
