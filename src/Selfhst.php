@@ -10,6 +10,15 @@ namespace IconifySet;
  */
 enum Selfhst: string
 {
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:1337x */
+    case _1337x = 'selfhst:1337x';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:1337x-dark */
+    case _1337xDark = 'selfhst:1337x-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:1337x-light */
+    case _1337xLight = 'selfhst:1337x-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:1panel */
     case _1panel = 'selfhst:1panel';
 
@@ -459,6 +468,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:alexandrie-light */
     case AlexandrieLight = 'selfhst:alexandrie-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:algosec */
+    case Algosec = 'selfhst:algosec';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:algosec-dark */
+    case AlgosecDark = 'selfhst:algosec-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:algosec-light */
+    case AlgosecLight = 'selfhst:algosec-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:aliasvault */
     case Aliasvault = 'selfhst:aliasvault';
@@ -1971,6 +1989,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bludit-light */
     case BluditLight = 'selfhst:bludit-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bluecat-networks */
+    case BluecatNetworks = 'selfhst:bluecat-networks';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bluecat-networks-dark */
+    case BluecatNetworksDark = 'selfhst:bluecat-networks-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bluecat-networks-light */
+    case BluecatNetworksLight = 'selfhst:bluecat-networks-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:bluesky */
     case Bluesky = 'selfhst:bluesky';
@@ -10615,6 +10642,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lunasea-light */
     case LunaseaLight = 'selfhst:lunasea-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lychee */
+    case Lychee = 'selfhst:lychee';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lychee-dark */
+    case LycheeDark = 'selfhst:lychee-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lychee-light */
+    case LycheeLight = 'selfhst:lychee-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lyft */
     case Lyft = 'selfhst:lyft';
 
@@ -11178,6 +11214,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:medusa-light */
     case MedusaLight = 'selfhst:medusa-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:meduzavpn */
+    case Meduzavpn = 'selfhst:meduzavpn';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:meduzavpn-dark */
+    case MeduzavpnDark = 'selfhst:meduzavpn-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:meduzavpn-light */
+    case MeduzavpnLight = 'selfhst:meduzavpn-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:meelo */
     case Meelo = 'selfhst:meelo';
@@ -12343,6 +12388,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mxroute-light */
     case MxrouteLight = 'selfhst:mxroute-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:myanonamouse */
+    case Myanonamouse = 'selfhst:myanonamouse';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:myanonamouse-dark */
+    case MyanonamouseDark = 'selfhst:myanonamouse-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:myanonamouse-light */
+    case MyanonamouseLight = 'selfhst:myanonamouse-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mydrive */
     case Mydrive = 'selfhst:mydrive';
 
@@ -12978,6 +13032,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:nezha-light */
     case NezhaLight = 'selfhst:nezha-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:nference */
+    case Nference = 'selfhst:nference';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:nference-dark */
+    case NferenceDark = 'selfhst:nference-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:nference-light */
+    case NferenceLight = 'selfhst:nference-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:nforwardauth */
     case Nforwardauth = 'selfhst:nforwardauth';
