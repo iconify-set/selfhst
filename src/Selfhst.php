@@ -994,6 +994,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:apple */
     case Apple = 'selfhst:apple';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:apple-carplay */
+    case AppleCarplay = 'selfhst:apple-carplay';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:apple-carplay-dark */
+    case AppleCarplayDark = 'selfhst:apple-carplay-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:apple-carplay-light */
+    case AppleCarplayLight = 'selfhst:apple-carplay-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:apple-dark */
     case AppleDark = 'selfhst:apple-dark';
 
@@ -1344,6 +1353,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:attic-assets-light */
     case AtticAssetsLight = 'selfhst:attic-assets-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:attricat */
+    case Attricat = 'selfhst:attricat';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:attricat-dark */
+    case AttricatDark = 'selfhst:attricat-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:attricat-light */
+    case AttricatLight = 'selfhst:attricat-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:atuin */
     case Atuin = 'selfhst:atuin';
@@ -4732,6 +4750,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:duolingo-light */
     case DuolingoLight = 'selfhst:duolingo-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:duplicacy-exporter */
+    case DuplicacyExporter = 'selfhst:duplicacy-exporter';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:duplicacy-exporter-dark */
+    case DuplicacyExporterDark = 'selfhst:duplicacy-exporter-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:duplicacy-exporter-light */
+    case DuplicacyExporterLight = 'selfhst:duplicacy-exporter-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:duplicati */
     case Duplicati = 'selfhst:duplicati';
 
@@ -6292,6 +6319,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:freeipa-light */
     case FreeipaLight = 'selfhst:freeipa-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:freellmapi */
+    case Freellmapi = 'selfhst:freellmapi';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:freellmapi-dark */
+    case FreellmapiDark = 'selfhst:freellmapi-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:freellmapi-light */
+    case FreellmapiLight = 'selfhst:freellmapi-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:freepbx */
     case Freepbx = 'selfhst:freepbx';
 
@@ -6522,6 +6558,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:gentoo */
     case Gentoo = 'selfhst:gentoo';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:geometrikks */
+    case Geometrikks = 'selfhst:geometrikks';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:geometrikks-dark */
+    case GeometrikksDark = 'selfhst:geometrikks-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:geometrikks-light */
+    case GeometrikksLight = 'selfhst:geometrikks-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:geopulse */
     case Geopulse = 'selfhst:geopulse';
@@ -7368,6 +7413,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:gunkly-light */
     case GunklyLight = 'selfhst:gunkly-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:haben */
+    case Haben = 'selfhst:haben';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:haben-dark */
+    case HabenDark = 'selfhst:haben-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:haben-light */
+    case HabenLight = 'selfhst:haben-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:habitat-social */
     case HabitatSocial = 'selfhst:habitat-social';
@@ -8218,6 +8272,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:ideon-light */
     case IdeonLight = 'selfhst:ideon-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:idno */
+    case Idno = 'selfhst:idno';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:idno-dark */
+    case IdnoDark = 'selfhst:idno-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:idno-light */
+    case IdnoLight = 'selfhst:idno-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:ign */
     case Ign = 'selfhst:ign';
 
@@ -8620,6 +8683,15 @@ enum Selfhst: string
      */
     case Iru = 'selfhst:iru';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:issued */
+    case Issued = 'selfhst:issued';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:issued-dark */
+    case IssuedDark = 'selfhst:issued-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:issued-light */
+    case IssuedLight = 'selfhst:issued-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:it-glue */
     case ItGlue = 'selfhst:it-glue';
 
@@ -8646,6 +8718,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:itsm-ng-light */
     case ItsmNgLight = 'selfhst:itsm-ng-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:itunes */
+    case Itunes = 'selfhst:itunes';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:itunes-dark */
+    case ItunesDark = 'selfhst:itunes-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:itunes-light */
+    case ItunesLight = 'selfhst:itunes-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:iventoy */
     case Iventoy = 'selfhst:iventoy';
@@ -8907,6 +8988,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jitsi-meet-light */
     case JitsiMeetLight = 'selfhst:jitsi-meet-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jobrat */
+    case Jobrat = 'selfhst:jobrat';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jobrat-dark */
+    case JobratDark = 'selfhst:jobrat-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:jobrat-light */
+    case JobratLight = 'selfhst:jobrat-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:joomla */
     case Joomla = 'selfhst:joomla';
@@ -10504,6 +10594,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:logseq-light */
     case LogseqLight = 'selfhst:logseq-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:logshed */
+    case Logshed = 'selfhst:logshed';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:logshed-dark */
+    case LogshedDark = 'selfhst:logshed-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:logshed-light */
+    case LogshedLight = 'selfhst:logshed-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:logtide */
     case Logtide = 'selfhst:logtide';
 
@@ -11058,6 +11157,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mattermost-light */
     case MattermostLight = 'selfhst:mattermost-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mausbot */
+    case Mausbot = 'selfhst:mausbot';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mausbot-dark */
+    case MausbotDark = 'selfhst:mausbot-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mausbot-light */
+    case MausbotLight = 'selfhst:mausbot-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:mautic */
     case Mautic = 'selfhst:mautic';
@@ -16258,6 +16366,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:printables-light */
     case PrintablesLight = 'selfhst:printables-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:printbench */
+    case Printbench = 'selfhst:printbench';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:printbench-dark */
+    case PrintbenchDark = 'selfhst:printbench-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:printbench-light */
+    case PrintbenchLight = 'selfhst:printbench-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:privadovpn */
     case Privadovpn = 'selfhst:privadovpn';
 
@@ -18091,6 +18208,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:safebox-light */
     case SafeboxLight = 'selfhst:safebox-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:safebucket */
+    case Safebucket = 'selfhst:safebucket';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:safebucket-dark */
+    case SafebucketDark = 'selfhst:safebucket-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:safebucket-light */
+    case SafebucketLight = 'selfhst:safebucket-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:safeline */
     case Safeline = 'selfhst:safeline';
 
@@ -19393,6 +19519,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:sshwifty-light */
     case SshwiftyLight = 'selfhst:sshwifty-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:staaash */
+    case Staaash = 'selfhst:staaash';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:staaash-dark */
+    case StaaashDark = 'selfhst:staaash-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:staaash-light */
+    case StaaashLight = 'selfhst:staaash-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:stackspin */
     case Stackspin = 'selfhst:stackspin';
 
@@ -20295,6 +20430,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:thingiverse-light */
     case ThingiverseLight = 'selfhst:thingiverse-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:thingport */
+    case Thingport = 'selfhst:thingport';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:thingport-dark */
+    case ThingportDark = 'selfhst:thingport-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:thingport-light */
+    case ThingportLight = 'selfhst:thingport-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:thingsboard */
     case Thingsboard = 'selfhst:thingsboard';
