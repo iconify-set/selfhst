@@ -7774,6 +7774,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:here-now-light */
     case HereNowLight = 'selfhst:here-now-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:heritage-genealogy */
+    case HeritageGenealogy = 'selfhst:heritage-genealogy';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:heritage-genealogy-dark */
+    case HeritageGenealogyDark = 'selfhst:heritage-genealogy-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:heritage-genealogy-light */
+    case HeritageGenealogyLight = 'selfhst:heritage-genealogy-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:hermes-agent */
     case HermesAgent = 'selfhst:hermes-agent';
 
@@ -9984,6 +9993,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:laudspeaker-light */
     case LaudspeakerLight = 'selfhst:laudspeaker-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lazybackup */
+    case Lazybackup = 'selfhst:lazybackup';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lazybackup-dark */
+    case LazybackupDark = 'selfhst:lazybackup-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:lazybackup-light */
+    case LazybackupLight = 'selfhst:lazybackup-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:ldap */
     case Ldap = 'selfhst:ldap';
@@ -12838,6 +12856,15 @@ enum Selfhst: string
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:netlock-rmm-light */
     case NetlockRmmLight = 'selfhst:netlock-rmm-light';
 
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:netmedic */
+    case Netmedic = 'selfhst:netmedic';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:netmedic-dark */
+    case NetmedicDark = 'selfhst:netmedic-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:netmedic-light */
+    case NetmedicLight = 'selfhst:netmedic-light';
+
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:netonnet */
     case Netonnet = 'selfhst:netonnet';
 
@@ -15483,6 +15510,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:photoprism-light */
     case PhotoprismLight = 'selfhst:photoprism-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:php */
+    case Php = 'selfhst:php';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:php-dark */
+    case PhpDark = 'selfhst:php-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:php-light */
+    case PhpLight = 'selfhst:php-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:phpmyadmin */
     case Phpmyadmin = 'selfhst:phpmyadmin';
@@ -23241,6 +23277,15 @@ enum Selfhst: string
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:zerotier-light */
     case ZerotierLight = 'selfhst:zerotier-light';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:zfs-rent */
+    case ZfsRent = 'selfhst:zfs-rent';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:zfs-rent-dark */
+    case ZfsRentDark = 'selfhst:zfs-rent-dark';
+
+    /** @see https://icones.js.org/collection/selfhst?icon=selfhst:zfs-rent-light */
+    case ZfsRentLight = 'selfhst:zfs-rent-light';
 
     /** @see https://icones.js.org/collection/selfhst?icon=selfhst:zigbee */
     case Zigbee = 'selfhst:zigbee';
